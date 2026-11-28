@@ -1,0 +1,200 @@
+[
+  {
+    "id": "A01-F01",
+    "title": "Ehm: first correction",
+    "question": "Does P₁(N) tend to zero? P₁ is the arithmetic correction defined in the Ehm section.",
+    "historical_status": "PROOF_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "A candidate logarithmic saving of order (log N)^(-1/4) was reported. Check the double zero of the Dirichlet series at 1 and uniform summation over m.",
+    "reading": "research/Ehm.md"
+  },
+  {
+    "id": "A01-F02",
+    "title": "Ehm: fixed Fourier modes",
+    "question": "For every fixed nonzero integer r, does F_N(r) tend to zero?",
+    "historical_status": "OPEN",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "A single frequency does not settle the universal quantifier.",
+    "reading": "research/Ehm.md"
+  },
+  {
+    "id": "A01-F03",
+    "title": "Ehm: signed spectral tail",
+    "question": "Does lim_{H→∞} limsup_{N→∞} |Σ_{r>H} d(r) Im F_N(r)/r| = 0?",
+    "historical_status": "OPEN",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "The order of the limits is essential; fixed-N convergence is insufficient.",
+    "reading": "research/Ehm.md"
+  },
+  {
+    "id": "A01-F04",
+    "title": "Ehm: primitive rays",
+    "question": "For each fixed 1<u<v, does |R_B(u,v)| ≤ C B^(1−δ) hold with C,δ>0 independent of B?",
+    "historical_status": "CONDITIONAL_TRANSFER_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "The historical Mellin route proposes O(B^(3/4+ε)) under the assumed zero-free half-plane Re s>7/8. No proof of that premise is supplied.",
+    "reading": "research/Ehm.md"
+  },
+  {
+    "id": "A01-F05",
+    "title": "Ehm: bilinear short windows",
+    "question": "For every fixed θ in (7/9,1) and every fixed real smooth W supported in [0,2], does D_N(θ,W) tend to zero?",
+    "historical_status": "OPEN",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "Fourier separation is a useful reduction, not cancellation. Keep W fixed and preserve the full θ interval.",
+    "reading": "research/Ehm.md"
+  },
+  {
+    "id": "A02-C01",
+    "title": "Gram: incremental pivot",
+    "question": "Do positive constants c,C exist such that c log(n)/n² ≤ h_n ≤ C log(n)/n² for all sufficiently large n?",
+    "historical_status": "REFUTATION_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "The profinite candidate predicts vanishing normalized pivots in a uniform-window average; if proved, it refutes the lower bound.",
+    "reading": "research/Gram.md"
+  },
+  {
+    "id": "A02-C02",
+    "title": "Gram: alignment with Möbius",
+    "question": "Eventually for every N, is Δ_N>0 and (wᵀv)²/(wᵀSw) ≥ κΔ_N for some fixed κ>0?",
+    "historical_status": "OPEN",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "Use the original Schur block and w=(μ(N+1),…,μ(2N)); a positive Δ_N does not control the angle.",
+    "reading": "research/Gram.md"
+  },
+  {
+    "id": "A02-C03",
+    "title": "Gram: moments of the global minimizer",
+    "question": "For c*=G_N⁻¹b, is |Σc*_n−3|+|Σc*_n/n−1|=O(1/log N)?",
+    "historical_status": "OPEN",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "A perturbation may preserve both moments but change variance. This is a question about the actual optimizer.",
+    "reading": "research/Gram.md"
+  },
+  {
+    "id": "A02-C04",
+    "title": "Gram: periodic variance",
+    "question": "Is W_N=(c*)ᵀV c*=O(log(N+1))?",
+    "historical_status": "REFUTATION_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "A historical candidate gives W_N ≥ C_κ N^κ eventually for each 0<κ<1/20; independent validation is missing.",
+    "reading": "research/Gram.md"
+  },
+  {
+    "id": "A02-C05",
+    "title": "Gram: quadratic prefix",
+    "question": "With a the minimizer using exactly N² cells, is ||a−c*||_G ≤ C/N eventually?",
+    "historical_status": "OPEN",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "Gram.md reconstructs the exact signed-tail reduction and implements a fixed-dimension rational enclosure. Increasing the minimizer horizon changes the question.",
+    "reading": "research/Gram.md"
+  },
+  {
+    "id": "A03-C01",
+    "title": "Weil–Suzuki: heat trace",
+    "question": "Is a↦Tr(exp(−2A_a)) continuously differentiable for every a>0, including prime-power thresholds?",
+    "historical_status": "PROOF_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "A finite matrix trace or a derivative of one Rayleigh quotient cannot settle the infinite trace.",
+    "reading": "research/Weil-Suzuki.md"
+  },
+  {
+    "id": "A03-C02",
+    "title": "Weil–Suzuki: parity counts",
+    "question": "For all a>0 and E∈ℝ, is |N_a^+(E)−N_a^−(E)|≤1, counting eigenvalues strictly below E with multiplicity?",
+    "historical_status": "REFUTATION_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "The historical refutation is not reproduced here. Local Sturm comparison does not automatically extend to nonlocal operators.",
+    "reading": "research/Weil-Suzuki.md"
+  },
+  {
+    "id": "A03-C03",
+    "title": "Weil: Möbius test packets",
+    "question": "For all integers N≥2, is Q_W(v_N)≥0, where v_N(x)=Σ_{n≤N} μ(n)n^(-1/2) φ(x−log n) and φ is specified in the Weil–Suzuki note?",
+    "historical_status": "CONDITIONAL_ON_RH_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "Conditional on RH, the classical Weil criterion gives nonnegativity. No unconditional conclusion is obtained here.",
+    "reading": "research/Weil-Suzuki.md"
+  },
+  {
+    "id": "A03-C04",
+    "title": "Weil–Suzuki: heat residue",
+    "question": "For all a>0, does R(a)=lim_{t↓1}(t−1)Tr(exp(−tA_a)) exist, finite and positive, with finite one-sided derivatives and positive jump R′_+−R′_- at a=log(p^k)/2?",
+    "historical_status": "PROOF_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "A closed-walk representation is a candidate; the spectral limit is the hard step.",
+    "reading": "research/Weil-Suzuki.md"
+  },
+  {
+    "id": "A03-C05",
+    "title": "Weil–Suzuki: unique continuation",
+    "question": "Must an eigenfunction of the full A_a that vanishes almost everywhere on a nonempty open subinterval vanish everywhere almost everywhere?",
+    "historical_status": "PROOF_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "Do not discard arithmetic translations in the eigenvalue equation on the zero interval.",
+    "reading": "research/Weil-Suzuki.md"
+  },
+  {
+    "id": "A03-N08",
+    "title": "Weil–Suzuki: closed-walk residue",
+    "question": "Is R(a)=2C(a) for every a>0, with C(a) the closed-walk series defined in the Weil–Suzuki note?",
+    "historical_status": "PROOF_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "The geometry of finite translation words is exact; identifying the trace residue needs a separate argument.",
+    "reading": "research/Weil-Suzuki.md"
+  },
+  {
+    "id": "A03-N09",
+    "title": "Weil–Suzuki: strict spectral monotonicity",
+    "question": "For all 0<a<b and all j≥1, is λ_j(A_b)<λ_j(A_a), with multiplicities?",
+    "historical_status": "PROOF_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "A conditional min–max derivation from unique continuation is supplied; the premise must be checked.",
+    "reading": "research/Weil-Suzuki.md"
+  },
+  {
+    "id": "A04-C1",
+    "title": "Balazard: correlations",
+    "question": "For fixed positive integers a,b and each ε>0, is |⟨S_{aK},S_{bK}⟩−C(a,b)|=O_{a,b,ε}(K^(−1/8+ε))?",
+    "historical_status": "CONDITIONAL_TRANSFER_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "The qualitative limit is reconstructed in Balazard.md. The historical candidate gives K^(−1/5+ε) under Z(7/8); no independent verification of the rate, transfer or premise.",
+    "reading": "research/Balazard.md"
+  },
+  {
+    "id": "A04-C2",
+    "title": "Balazard: spectral extremes",
+    "question": "For the arithmetic matrix C(a,b) on 1≤a,b≤N, are λ_min comparable to 1/log(2N) and λ_max comparable to sqrt(log(2N))?",
+    "historical_status": "REFUTATION_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "A spectral correction is reconstructed in Balazard.md: the proposed orders are (log log N)^(-2) and (log log N)^2. Review the proof independently; finite experiments do not establish these orders.",
+    "reading": "research/Balazard.md"
+  },
+  {
+    "id": "A04-C3",
+    "title": "Balazard: rational slopes",
+    "question": "Does M(q)=φ_Euler(q)^(-1)Σ_{q<p≤2q,gcd(p,q)=1} B(p,q) have a finite limit through all integer denominators q→∞?",
+    "historical_status": "PROOF_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "Review the exact cotangent formula, denominator averaging, and existing literature before claiming novelty.",
+    "reading": "research/Balazard.md"
+  },
+  {
+    "id": "A04-C4",
+    "title": "Weil–Suzuki: pre-threshold ground state",
+    "question": "For every 0<a<log(2)/2, is the lowest eigenvalue simple with a strictly positive even real eigenfunction, and is λ₁(A_a)−log(1/a) strictly increasing?",
+    "historical_status": "PROOF_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "An internal candidate proof was reported. Finite discretizations alone cannot establish it.",
+    "reading": "research/Weil-Suzuki.md"
+  },
+  {
+    "id": "A04-C5",
+    "title": "Ehm: second correction",
+    "question": "For all N≥3, does |P₂(N)|≤C(log N)^(-1/4) hold?",
+    "historical_status": "PROOF_CANDIDATE",
+    "public_status": "UNVERIFIED_HISTORICAL_QUESTION",
+    "review_target": "A candidate O(1/log N) bound was reported; neither correction by itself proves RH.",
+    "reading": "research/Ehm.md"
+  }
+]

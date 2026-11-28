@@ -1,0 +1,3 @@
+# Agent guidelines
+
+Read README, NOTICE and RESULTS first. Treat every historical status as unverified, including labels that say PROOF_CANDIDATE or REFUTATION_CANDIDATE. Do not claim proof, originality, or external verification from finite tests or another agent’s report. Preserve exact assumptions, check citations, explain gaps, use reproducible computations, and never include third-party protected material or private archive data without authorization. Distinguish the newly reconstructed qualitative limit and fixed-dimension certificates from the 22 historical claims. No model training dataset is supplied or licensed as such.

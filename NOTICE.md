@@ -1,0 +1,11 @@
+# Rights, provenance and limits
+
+RH Open is distributed under the licenses described below, to the extent the contributors hold the necessary rights. This edition includes newly authored AI-assisted explanations, mathematical statements in new wording, independent elementary derivations, and newly written Python utilities. It contains no verbatim historical manuscript, third-party paper, imported third-party code, raw research archive, chat export, or third-party dataset. Public bibliographic metadata is used only to identify works.
+
+- Python source files and repository tooling are offered under Apache License 2.0 (see [LICENSE](LICENSE)). Copyright 2026 RH Open contributors.
+- Original explanatory Markdown and project-authored JSON catalog are offered under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), legal terms [here](https://creativecommons.org/licenses/by/4.0/legalcode.en), to the extent the publisher holds rights. Attribute RH Open and cite the version; cite original researchers for their contributions. The Apache license text itself, bibliographic facts, mathematical concepts and third-party rights are not relicensed.
+- No assertion of exclusive copyright over mathematical formulas or AI-generated material is made. No license to third-party works is granted. Attribution is to RH Open contributors.
+
+The private archive provided the research questions and historical status labels (M059–M090). In the prior package, 53 imported source entries were traced to their archive members by SHA-256. Matching hashes do not establish ownership or authority. Their verbatim expression was excluded from this edition because full chain-of-title evidence was unavailable. The summaries preserve selected mathematical information, not complete proof texts. A legal guarantee, exhaustive similarity search or determination of originality is not asserted. See [REFERENCES](REFERENCES.md) for rights policy sources.
+
+If you believe material violates your rights, use a private reporting channel offered by the hosting platform; do not post personal information or private evidence in public issues. For scientific errors, open an issue with the claim ID and exact mathematical gap. Correcting mistakes is welcome.
