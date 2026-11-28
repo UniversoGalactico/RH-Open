@@ -1,6 +1,6 @@
 # Research index
 
-The 22 entries below are new summaries of questions in the private M059–M090 research archive. The historical labels describe what that project reported, not this edition’s conclusions. These summaries are not substitutes for the original technical contracts; where a definition is incomplete, reconstruct it from the cited literature before attempting a proof. No priority, peer review or proof of RH is claimed.
+The 22 entries below are new summaries of questions in the private M059–M090 research archive. The historical labels describe what that project reported, not this edition’s conclusions. All 22 original questions remain marked as unverified historical questions in the machine-readable catalog. This does not negate the separate reconstructed arguments in the research notes: the qualitative Balazard limit is weaker than C1, and the reconstructed C2 spectral correction is a proposed refutation pending independent review. These summaries are not substitutes for the original technical contracts; where a definition is incomplete, reconstruct it from the cited literature before attempting a proof. No priority, peer review or proof of RH is claimed.
 
 | ID | Topic | Historical label |
 |---|---|---|

@@ -1,15 +1,15 @@
 {
   ".github/ISSUE_TEMPLATE/mathematical_gap.md": "449146bd61cff04a6a94b06bbb1c84b55d481b80aa0202f7f33ef504d2666e37",
   ".gitignore": "b0ac58ae4c3f31c84735a2893af2eef3f972162e5023555a65f45883543652c3",
-  "AGENTS.md": "ee2374df452ffef6e17da0a7573ba95def4fa0918b72a79b863aed7ed9ecd964",
-  "CITATION.cff": "8cfa3b47bd747b7d0550d508872dc76577aa9a8ded28e71ae2f41a2e9c8c3551",
+  "AGENTS.md": "c4b27a8cab37a54cb33c321130937aecc22ca69da7c627021411ae78bae63faf",
+  "CITATION.cff": "c1d02a8386cce750293a3d9cb52e8744cf93395e72a819ab312008b52d9fc1a1",
   "CONTRIBUTING.md": "37409be6c3dc56f2174dfa62c168189203fba3b4b602dc2b13e66511501dc3a0",
   "LESSONS.md": "58c6cd240210b9bc7253b478180f4f62419b610614be54f623539e3ccf91d994",
   "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-  "NOTICE.md": "f0d39d15161a38fbe00ca3f2c34b38126994da351f3a19eaa82b31c96b19c91f",
-  "README.md": "f8078b8e87e9e22b3c3d7aa8f4096bdcaf8b63cf6afc2b6fdb209cd40309eb05",
+  "NOTICE.md": "536590703ae87ea1979dad408bb2497f68acc385fdf527191558fcf9f3f6c56d",
+  "README.md": "2c68a59d7aecf578c9c8a210360a7e2dc1703a41932b5746c2e3cdffc1fd6f8f",
   "REFERENCES.md": "d627c6fec5a94088afb59229404da879767abb56f185a084a614d96d52229437",
-  "RESULTS.md": "ea4600495b7dd583dc31414a687a95bc8025018ff18d48d0fad275b8e83a7901",
+  "RESULTS.md": "0b926080444ceae785254e8b8876a2d40e33cd514a14120ab643c4521f70a7ee",
   "experiments/README.md": "44ede406c3af360311b6f5790301e9a0c6dd6b7bce721e938429042591ccc44c",
   "experiments/certified_gram.py": "629e6122b399d57bc28a7bde952154e58ef7f9a0022ec8da77fc2de8d287bbec",
   "experiments/exact_checks.py": "bff34ff6109113b5fcf779d41f80ad2873ee0b2d0a9b455486e4018bce1e9a51",
@@ -21,5 +21,5 @@
   "tests/test_certified_gram.py": "ebc5c4a46bcead1e7bcd1b7a1931e6b5197ef13069e0676c4772bf5f9b8b6b9a",
   "tests/test_derivations.py": "627121aed5bc10919744b3eb052e3b0ba1ae78bda69c049b19e4b92c457ec1cf",
   "tests/test_exact.py": "f0e44dd92af5455ec8bdcc703fcff071ec7ffe572387a8ccef617193c32eacf5",
-  "tools/check_release.py": "d6f836fb94bac226e000208e0a1e3cbdf4649ac79fdbdedd112dde69381f6605"
+  "tools/check_release.py": "46189580eefd2eaa841ec8192c94f68bb688162a9ac41eb07b26bd9c2fcd974d"
 }

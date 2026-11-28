@@ -60,6 +60,17 @@ def check():
         safe_path(c['reading'])
         if f"## {c['id']} — {c['title']}" not in catalog or c['question'] not in catalog or c['review_target'] not in catalog:
             raise ValueError('catalog and JSON diverge')
+        row = f"| {c['id']} | [{c['title']}]({c['reading']}) | {c['historical_status']} |"
+        if catalog.splitlines().count(row) != 1:
+            raise ValueError('catalog table and JSON diverge: '+c['id'])
+    rows = re.findall(r'^\| (A\d{2}-[A-Z]\d+) \|', catalog, flags=re.MULTILINE)
+    if len(rows) != 22 or set(rows) != expected:
+        raise ValueError('unexpected catalog table IDs')
+    citation = safe_path('CITATION.cff').read_text(encoding='utf-8')
+    readme = safe_path('README.md').read_text(encoding='utf-8')
+    version = re.search(r'^version: (\d+\.\d+\.\d+)$', citation, re.MULTILINE)
+    if not version or f'Current edition: **v{version.group(1)}**.' not in readme:
+        raise ValueError('README and citation versions diverge')
     count=0
     for name in actual:
         if not name.endswith('.md'):continue
